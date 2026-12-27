@@ -5,21 +5,21 @@
 class GoSylt < Formula
   desc "Read and write synced lyrics (SYLT) in MP3 files"
   homepage "https://github.com/mogita/go-sylt"
-  version "0.3.0"
+  version "1.0.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mogita/go-sylt/releases/download/v0.3.0/go-sylt-0.3.0-darwin-amd64.tar.gz"
-      sha256 "b94187419f3f4f24fe7c157f8243ee6e5b95868556275d803a98a87d2bc3d4a3"
+      url "https://github.com/mogita/go-sylt/releases/download/v1.0.0/go-sylt-1.0.0-darwin-amd64.tar.gz"
+      sha256 "c4d485b2bc776f3b27f8dcccac7dc4a1edc8134b099666e8be37ebb47b4091f6"
 
       define_method(:install) do
         bin.install "go-sylt"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mogita/go-sylt/releases/download/v0.3.0/go-sylt-0.3.0-darwin-arm64.tar.gz"
-      sha256 "1f22bad18934b03df26c39ab21c6d15078e57e68099e3cd66fafd1973b73e6eb"
+      url "https://github.com/mogita/go-sylt/releases/download/v1.0.0/go-sylt-1.0.0-darwin-arm64.tar.gz"
+      sha256 "059ddc6fcc74b0fe26d6a9054b101ae07105aee4d2b1822d8ddaff425d6c584f"
 
       define_method(:install) do
         bin.install "go-sylt"
@@ -29,15 +29,15 @@ class GoSylt < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mogita/go-sylt/releases/download/v0.3.0/go-sylt-0.3.0-linux-amd64.tar.gz"
-      sha256 "a21949a956d60e3f9e8711ab44c4438603f4fe6387318033e7d77a00e753148b"
+      url "https://github.com/mogita/go-sylt/releases/download/v1.0.0/go-sylt-1.0.0-linux-amd64.tar.gz"
+      sha256 "34954d1e3a025384a4eba5fa67f93d936310a6eae9084f9877667c15c716ec5b"
       define_method(:install) do
         bin.install "go-sylt"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mogita/go-sylt/releases/download/v0.3.0/go-sylt-0.3.0-linux-arm64.tar.gz"
-      sha256 "b0f15c9d1c462f587f9ab7cdb89cb66c22a9a5ebd03c9f4305d0faedf627ac84"
+      url "https://github.com/mogita/go-sylt/releases/download/v1.0.0/go-sylt-1.0.0-linux-arm64.tar.gz"
+      sha256 "463a7ec080fb32ac2b3f2181f96ac7511931c09a96eaf7baa245f48528aeb1cd"
       define_method(:install) do
         bin.install "go-sylt"
       end
